@@ -141,7 +141,7 @@ The program is named `CarrotClient` (`CarrotClient.exe` on Windows).
 
 ## Client mods
 
-Put your client-side mods in the `clientmods` folder.
+Put your client-side mods in the `clientmods` folder. (you don't have to put them always in `clientmods`)
 
 ## Rules
 
