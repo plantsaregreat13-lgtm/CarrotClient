@@ -5,6 +5,8 @@ CarrotClient is a fork of **DevClient**, which builds on Lunarchy and CloakV4.
 
 sorry it don't show the unzip file and everything inside so just extract the file and there should be a folder that shows CarrotClient.
 
+Find a problem make an issue also any ideas make a issue i might just make it and put it in.
+
 ## What makes it different
 
 - Its own name, logo, menu header, loading bar and carrot field background.
