@@ -4,7 +4,7 @@ A client for **Luanti** and **Mineclonia**, made by **Redlinefarmer**.
 CarrotClient is a fork of **DevClient**, which builds on Lunarchy and CloakV4.
 
 sorry it don't show the unzip file and everything inside so just extract the file and there should be a folder that shows CarrotClient.
-
+btw don't mind the logo its made for the farming side of them client.
 Find a problem make an issue also any ideas make a issue i might just make it and put it in.
 
 ## What makes it different
